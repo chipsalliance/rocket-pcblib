@@ -51,7 +51,7 @@ Repository history records local changes, including names and coordinate transfo
 | [CHIPSAlliance_Package_TO_SOT_SMD.3dshapes/SOT-353_SC-70-5.step](../CHIPSAlliance_Package_TO_SOT_SMD.3dshapes/SOT-353_SC-70-5.step) |
 | [CHIPSAlliance_Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step](../CHIPSAlliance_Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step) |
 
-The following footprints are identified KiCad derivatives under the same license and exception:
+The following KiCad symbols and footprints use the same license and exception:
 
 | File | Source and changes |
 | --- | --- |
@@ -62,6 +62,9 @@ The following footprints are identified KiCad derivatives under the same license
 | [Amphenol 132134-11 footprint](../CHIPSAlliance_Connector_Coaxial.pretty/SMA_Amphenol_132134-11_Vertical.kicad_mod) | [KiCad 132134-11 footprint](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/master/Connector_Coaxial.pretty/SMA_Amphenol_132134-11_Vertical.kicad_mod). Enlarged the copper lands to 2.50 mm and updated the description, keywords and model path. |
 | [RMQ0024A footprint](../CHIPSAlliance_Package_DFN_QFN.pretty/Texas_RMQ0024A_WQFN-24-1EP_3x3mm_P0.4mm_EP1.9x1.9mm.kicad_mod) | KiCad kicad-footprints 10.0.8. Model path changed. Upstream URL is in the footprint. |
 | [HR911105A footprint](../CHIPSAlliance_Connector.pretty/RJ45_Hanrun_HR911105A_Horizontal.kicad_mod) | KiCad kicad-footprints 10.0.8. Model path changed. Upstream URL is in the footprint. |
+| [DE9 mounting-hole symbols](../CHIPSAlliance_Connector.kicad_sym) | KiCad 10.0.8 [DE9_Pins_MountingHoles](https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Connector.kicad_symdir/DE9_Pins_MountingHoles.kicad_sym) and [DE9_Socket_MountingHoles](https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/10.0.8/Connector.kicad_symdir/DE9_Socket_MountingHoles.kicad_sym). The symbol definitions are copied unchanged into the CHIPS Alliance connector library. Both retain the `DB9` search keyword and the shared `SH` pin. |
+| [DE9 right-angle pins footprint](../CHIPSAlliance_Connector.pretty/DSUB-9_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm.kicad_mod) | Unmodified [KiCad 10.0.8 footprint](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Connector_Dsub.pretty/DSUB-9_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm.kicad_mod). Choose with the pins symbol after checking the connector drawing. |
+| [DE9 right-angle socket footprint](../CHIPSAlliance_Connector.pretty/DSUB-9_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm.kicad_mod) | Unmodified [KiCad 10.0.8 footprint](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/10.0.8/Connector_Dsub.pretty/DSUB-9_Socket_Horizontal_P2.77x2.84mm_EdgePinOffset9.90mm_Housed_MountingHolesOffset11.32mm.kicad_mod). Choose with the socket symbol after checking the connector drawing. |
 
 
 ## Older KiCad models
