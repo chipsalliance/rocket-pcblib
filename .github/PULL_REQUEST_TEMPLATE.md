@@ -2,6 +2,7 @@
 - [ ] Applicable KLC rules are checked. Exceptions and supporting evidence are recorded.
 - [ ] Pin mapping, polarity, dimensions, mask and paste match manufacturer data.
 - [ ] Library references, `${REFERENCE}` and model paths resolve without local absolute paths.
+- [ ] Bundled models use `${KIPRJMOD}/library/` and resolve to tracked files. KiCad models use `${KICAD10_3DMODEL_DIR}/`. The [F9.3 exception](https://github.com/chipsalliance/rocket-pcblib#3d-model-paths) covers only the prefix.
 - [ ] Changed 3D models are checked for dimensions, alignment, scale and valid solids.
 - [ ] Sources, authorship, redistribution rights and required license texts are recorded.
 - [ ] Footprint descriptions include the datasheet URL where applicable. Editable model sources live in rocket-pcblib-generators, with a pinned link in the source index under LICENSES.

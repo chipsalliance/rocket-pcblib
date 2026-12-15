@@ -1,0 +1,275 @@
+(footprint "Skyworks_Si569_5x7mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "569AAAA002024ABG, 8-pin SMD oscillator, 5x7mm, https://www.skyworksinc.com/-/media/SkyWorks/SL/documents/public/data-sheets/si569.pdf")
+	(tags "oscillator SMD clock")
+	(property "Reference" "REF**"
+		(at 0 -4.7 0)
+		(layer "F.SilkS")
+		(uuid "a01aa92f-4d90-5dc6-94c5-ada5233729c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Skyworks_Si569_5x7mm"
+		(at 0 4.7 0)
+		(layer "F.Fab")
+		(uuid "a58d9361-b597-510c-9d66-e6ead52d7811")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4a034e9-7d63-43f5-bd72-e29ff1d63814")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df9682f9-40ef-423d-a849-fa638fd176e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.2 -3.94)
+		(end -2.6 -3.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9cc2900c-5a1f-5467-b687-3260109ade47")
+	)
+	(fp_line
+		(start -1.2 3.94)
+		(end -2.6 3.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4b19e8a8-0e3b-5f05-84ad-32c81514a21c")
+	)
+	(fp_line
+		(start 1.2 -3.94)
+		(end 2.6 -3.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "80b1d639-2777-5821-a77c-8edca6b00ad9")
+	)
+	(fp_line
+		(start 1.2 3.94)
+		(end 2.6 3.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "520a7111-3850-59b5-8633-20793bac8a51")
+	)
+	(fp_poly
+		(pts
+			(xy -3.5 -2.54) (xy -4 -2.24) (xy -4 -2.84)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "678bbe10-d2be-5828-8ba6-a78572e49780")
+	)
+	(fp_line
+		(start -3.35 -4.2)
+		(end 3.35 -4.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7652d9ba-eb9a-5bc6-9fa6-f8e6cc7f75b5")
+	)
+	(fp_line
+		(start -3.35 4.2)
+		(end -3.35 -4.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2fd13ffe-4237-590a-a614-7254e214c926")
+	)
+	(fp_line
+		(start 3.35 -4.2)
+		(end 3.35 4.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6cffcac5-ea26-518a-b035-7f2115e79158")
+	)
+	(fp_line
+		(start 3.35 4.2)
+		(end -3.35 4.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8e9fa84a-6005-5e16-8a7a-a9678bebc4f8")
+	)
+	(fp_line
+		(start -2.5 -2.5)
+		(end -1.5 -3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bb116c20-ea7d-5224-9400-a07da4bca369")
+	)
+	(fp_line
+		(start -2.5 3.5)
+		(end -2.5 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "520852c9-656c-50c0-b3c6-ed4f6777048c")
+	)
+	(fp_line
+		(start -1.5 -3.5)
+		(end 2.5 -3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c9f755b6-61b5-53eb-90b2-d578979021bb")
+	)
+	(fp_line
+		(start 2.5 -3.5)
+		(end 2.5 3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c001238c-1a26-5790-940a-10d614542817")
+	)
+	(fp_line
+		(start 2.5 3.5)
+		(end -2.5 3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5881c317-6758-5ad8-983e-04912262f9fd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "c861378f-7abe-50f9-9e76-e4b352ce3045")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.1 -2.54)
+		(size 1.95 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.096774)
+		(uuid "9663193b-a196-5fb2-af7f-9bf6602d1de0")
+	)
+	(pad "2" smd roundrect
+		(at -2.1 0)
+		(size 1.95 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.096774)
+		(uuid "c2254cfb-f571-59d5-ab04-6bac2b26af89")
+	)
+	(pad "3" smd roundrect
+		(at -2.1 2.54)
+		(size 1.95 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.096774)
+		(uuid "5989f7ce-bdeb-5ee7-b525-03aaaa350451")
+	)
+	(pad "4" smd roundrect
+		(at 2.1 2.54)
+		(size 1.95 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.096774)
+		(uuid "ff289872-0881-5fc9-aa2a-b1ce36e6f8e1")
+	)
+	(pad "5" smd roundrect
+		(at 2.1 0)
+		(size 1.95 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.096774)
+		(uuid "9ac51bf5-c4d8-5dc9-9d5d-4abda250fca4")
+	)
+	(pad "6" smd roundrect
+		(at 2.1 -2.54)
+		(size 1.95 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.096774)
+		(uuid "bb116c20-ea7d-5224-9400-a07da4bca369")
+	)
+	(pad "7" smd roundrect
+		(at 0 -3.025)
+		(size 0.75 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "c9f755b6-61b5-53eb-90b2-d578979021bb")
+	)
+	(pad "8" smd roundrect
+		(at 0 3.025)
+		(size 0.75 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "c001238c-1a26-5790-940a-10d614542817")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/library/CHIPSAlliance_Oscillator.3dshapes/Skyworks_Si569_5x7mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

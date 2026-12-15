@@ -1,0 +1,275 @@
+(footprint "Texas_SIA0008B_5x7mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "LMK61E2BAA-SIAR, 8-pin SMD oscillator, 5x7mm, https://www.ti.com/lit/ds/symlink/lmk61e2.pdf")
+	(tags "oscillator SMD clock")
+	(property "Reference" "REF**"
+		(at 0 -4.7 0)
+		(layer "F.SilkS")
+		(uuid "b8398dd2-0870-5434-92fa-32436601077a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Texas_SIA0008B_5x7mm"
+		(at 0 4.7 0)
+		(layer "F.Fab")
+		(uuid "ba7ef37e-5688-59dc-b09f-c3675809fc6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e6707d6a-0c5e-4bd6-ac64-a51bf7d05595")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "352cb9b6-199f-4a1c-81bf-d15aaefdf8c2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.2 -3.94)
+		(end -2.6 -3.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a358669-0dea-586f-bc8a-728f61abe240")
+	)
+	(fp_line
+		(start -1.2 3.94)
+		(end -2.6 3.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e91f558e-6461-56ea-8550-82297e6b8ed7")
+	)
+	(fp_line
+		(start 1.2 -3.94)
+		(end 2.6 -3.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b204eb9f-5af7-541e-a630-fd0b3f93b730")
+	)
+	(fp_line
+		(start 1.2 3.94)
+		(end 2.6 3.94)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae5131e7-78db-5c8a-8357-f21411f1c19a")
+	)
+	(fp_poly
+		(pts
+			(xy -3.5 -2.54) (xy -4 -2.24) (xy -4 -2.84)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "5fc37a63-b37d-5f64-940c-4442de75308d")
+	)
+	(fp_line
+		(start -2.75 -3.75)
+		(end 2.75 -3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf65050e-6a14-5b24-a03d-7b78fcc7fe28")
+	)
+	(fp_line
+		(start -2.75 3.75)
+		(end -2.75 -3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "386964e0-e54a-50b2-80c1-70efc85122e4")
+	)
+	(fp_line
+		(start 2.75 -3.75)
+		(end 2.75 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "43acfc36-83c3-5a8d-97ac-24d2137be773")
+	)
+	(fp_line
+		(start 2.75 3.75)
+		(end -2.75 3.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1dca89d6-a94f-50e3-b6cc-7465233f84c2")
+	)
+	(fp_line
+		(start -2.5 -2.5)
+		(end -1.5 -3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0be49c04-44dd-5b08-bc49-21a4fea1c5ed")
+	)
+	(fp_line
+		(start -2.5 3.5)
+		(end -2.5 -2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1aadbedc-2bb8-5dc7-b918-335629e40eeb")
+	)
+	(fp_line
+		(start -1.5 -3.5)
+		(end 2.5 -3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bc92d3db-e8c6-55c1-8df1-5a093c3e91fe")
+	)
+	(fp_line
+		(start 2.5 -3.5)
+		(end 2.5 3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd9c4f3c-6b49-53fa-833f-d6b8601dc0a2")
+	)
+	(fp_line
+		(start 2.5 3.5)
+		(end -2.5 3.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0eaaf949-815a-5ffa-9e6a-1052dcc5d95e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "5fdbd9da-22aa-5a69-a053-bcfae73eebd7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.85 -2.54)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "dee84fbe-c76e-5805-8830-6a7fc1305ee7")
+	)
+	(pad "2" smd roundrect
+		(at -1.85 0)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "50c060f7-0cad-5eed-b01a-269eb98018ad")
+	)
+	(pad "3" smd roundrect
+		(at -1.85 2.54)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "519d320c-5006-59e2-9f39-df8771392de5")
+	)
+	(pad "4" smd roundrect
+		(at 1.85 2.54)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "2c669300-ea4c-5328-8bb3-205a0bbb5a96")
+	)
+	(pad "5" smd roundrect
+		(at 1.85 0)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "d999d843-9323-5839-9da3-c40ea8880473")
+	)
+	(pad "6" smd roundrect
+		(at 1.85 -2.54)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "0be49c04-44dd-5b08-bc49-21a4fea1c5ed")
+	)
+	(pad "7" smd roundrect
+		(at 0 -2.865)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1875)
+		(uuid "bc92d3db-e8c6-55c1-8df1-5a093c3e91fe")
+	)
+	(pad "8" smd roundrect
+		(at 0 2.865)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1875)
+		(uuid "fd9c4f3c-6b49-53fa-833f-d6b8601dc0a2")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/library/CHIPSAlliance_Oscillator.3dshapes/Texas_SIA0008B_5x7mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
