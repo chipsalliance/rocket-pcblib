@@ -13,6 +13,36 @@ The [source index](LICENSES/README.md#project-generated-models) links to fixed g
 Contributions follow the applicable [KiCad Library Conventions](https://klc.kicad.org/).
 Use the pull request checklist and retain source and license information.
 
+## Assembly notes
+
+- Pair the HC-SFP-01L cage with the HC-SFP-20P connector. With both footprints
+  unrotated relative to their own models, rotate the cage 90 degrees and place
+  the receptacle centre 7.12 mm right and 30.90 mm above cage pad 1 in the
+  PCB editor. The cage encloses the receptacle, so their courtyards overlap.
+- The HC-SFP-01L and LAILAN IDC through-hole footprints use pad 1 as the origin.
+  Check the anchor and pad shapes when replacing a different land pattern.
+- FG-ST-C-16PCL-4.58 only has USB 2.0 contacts. The skipped numbers correspond
+  to absent SuperSpeed contacts. Stacked pin numbers use smaller text.
+- MCP4728 VOUTA through VOUTD are analog signal outputs. The MCP4728 and
+  TPS7A90 symbols use smaller text on selected pins for clearance.
+- The HC-SFP-20P, U.FL and Realtek QFN footprints retain rectangular lands.
+  The DSG0008A exposed pad uses two separate solder paste apertures.
+
+## Assembly notes
+
+- Pair the HC-SFP-01L cage with the HC-SFP-20P connector. With both footprints
+  unrotated relative to their own models, rotate the cage 90 degrees and place
+  the receptacle centre 7.12 mm right and 30.90 mm above cage pad 1 in the
+  PCB editor. The cage encloses the receptacle, so their courtyards overlap.
+- The HC-SFP-01L and LAILAN IDC through-hole footprints use pad 1 as the origin.
+  Check the anchor and pad shapes when replacing a different land pattern.
+- FG-ST-C-16PCL-4.58 only has USB 2.0 contacts. The skipped numbers correspond
+  to absent SuperSpeed contacts. Stacked pin numbers use smaller text.
+- MCP4728 VOUTA through VOUTD are analog signal outputs. The MCP4728 and
+  TPS7A90 symbols use smaller text on selected pins for clearance.
+- The HC-SFP-20P, U.FL and Realtek QFN footprints retain rectangular lands.
+  The DSG0008A exposed pad uses two separate solder paste apertures.
+
 ## 3D model paths
 
 This project makes one exception to the path prefix in [KLC F9.3](https://klc.kicad.org/footprint/f9/f9.3/).
