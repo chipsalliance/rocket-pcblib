@@ -43,6 +43,17 @@ Use the pull request checklist and retain source and license information.
 - The HC-SFP-20P, U.FL and Realtek QFN footprints retain rectangular lands.
   The DSG0008A exposed pad uses two separate solder paste apertures.
 
+## ALPS side-push switches
+
+Use SKRTLAE010 with a two-pin normally open switch symbol. Pad 1 is the
+center contact. Pad 2 joins both outer contacts and the mounting tabs.
+Connect pad 2 to ground when the shield must be grounded. The 0.90 mm
+unplated holes are 4.25 mm apart and 0.15 mm towards the actuator from
+the pad center. Check the shorter lands against the assembly process.
+
+SKRTLBE010 has no guide tabs and uses manufacturer pin numbering.
+Check the symbol, anchor and drill pattern when switching variants.
+
 ## 3D model paths
 
 This project makes one exception to the path prefix in [KLC F9.3](https://klc.kicad.org/footprint/f9/f9.3/).
