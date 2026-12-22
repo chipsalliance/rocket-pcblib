@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Single-port SFP shielding cage with 20 solder tails, https://datasheet.lcsc.com/datasheet/pdf/ee59a37c4ec71e41f893b36d32aebc27.pdf")
+	(descr "Single-port SFP shielding cage with 20 solder tails. At 90 degrees, place the HC-SFP-20P center (0 degrees) 7.12 mm right and 30.90 mm above pad 1. Courtyards overlap by design. https://datasheet.lcsc.com/datasheet/pdf/ee59a37c4ec71e41f893b36d32aebc27.pdf")
 	(tags "HCTL transceiver optical shield")
 	(property "Reference" "REF**"
 		(at 12.75 -2.08 0)
