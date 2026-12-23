@@ -37,7 +37,7 @@
   (pad "12" smd rect (at 0.375 -1.17) (size 0.5 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (solder_mask_margin -0.05) (solder_paste_margin -0.075) (uuid "14fe12b8-3afb-4313-9a08-fb7639c8d91a"))
   (pad "13" smd rect (at -0.375 -1.17 180) (size 0.5 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (solder_mask_margin -0.05) (solder_paste_margin -0.075) (uuid "4452fbe5-e474-4126-ba4f-f5735f4ca578"))
   (embedded_fonts no)
-  (model "${KIPRJMOD}/library/CHIPSAlliance_Converter_DCDC.3dshapes/Huawei_NAE03S03-B.step" (offset (xyz -0 -0 0)) (scale (xyz 1 1 1)) (rotate (xyz -0 -0 -90)))
+  (model "${KIPRJMOD}/library/CHIPSAlliance_Converter_DCDC.3dshapes/Huawei_NAE03S03-B.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
   (descr "Control_1 source land pattern: NAE03S03-B:MODULE_NAE03S03-B_SMD; https://datasheet.lcsc.com/lcsc/2309261609_HUAWEI-NAE03S03-B_C5632471.pdf")
   (tags "Huawei NAE03S03-B")
   (attr smd)
